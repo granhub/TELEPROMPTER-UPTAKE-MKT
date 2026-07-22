@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0f18">
+  <title>Teleprompter - UpTake MKT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="vinheta" id="vinhetaAbertura">
+    <div class="vinheta-fundo"></div>
+    <div class="vinheta-conteudo">
+      <img src="IDENTIDADE VISUAL UPTAKE MKT.png" alt="Logo da agência" class="logo-vinheta">
+      <span class="vinheta-etiqueta">Ambiente de gravação</span>
+      <h1>
+        <span id="nomeAgenciaAbertura">UpTake MKT</span>
+        <strong>Teleprompter</strong>
+      </h1>
+      <p>Organizando seus roteiros e preparando a leitura.</p>
+      <div class="barra-carregamento"><span></span></div>
+    </div>
+  </section>
+
+  <section class="vinheta oculto" id="vinhetaContagem">
+    <div class="vinheta-fundo"></div>
+    <div class="contagem-conteudo">
+      <img src="IDENTIDADE VISUAL UPTAKE MKT.png" alt="Logo da agência" class="logo-contagem">
+      <p class="contagem-titulo">Prepare-se</p>
+      <div class="contagem-numero" id="numeroContagem">3</div>
+      <p class="contagem-texto" id="textoContagem">A gravação começará em instantes</p>
+    </div>
+  </section>
+
+  <main class="aplicacao">
+    <header class="cabecalho">
+      <div class="marca">
+        <img src="IDENTIDADE VISUAL UPTAKE MKT.png" alt="Logo da agência" class="logo-cabecalho">
+        <div class="marca-texto">
+          <strong id="nomeAgenciaCabecalho">UpTake MKT</strong>
+          <span>Teleprompter</span>
+        </div>
+      </div>
+
+      <div class="cabecalho-acoes">
+        <button class="botao botao-secundario" id="botaoBiblioteca">Biblioteca</button>
+        <button class="botao botao-secundario acao-desktop" id="botaoSalvarProjeto">Salvar ajustes</button>
+        <button class="botao botao-principal" id="botaoTelaCheia">Tela cheia</button>
+      </div>
+    </header>
+
+    <section class="estrutura">
+
+      <aside class="barra-lateral">
+        <article class="card">
+          <div class="card-cabecalho">
+            <div><span class="indicador"></span><h2>Roteiro atual</h2></div>
+            <small>Edite e salve na biblioteca</small>
+          </div>
+
+          <div class="card-conteudo">
+            <div class="campo">
+              <label for="tituloRoteiro">Título do roteiro</label>
+              <input type="text" id="tituloRoteiro" placeholder="Ex.: Apresentação institucional">
+            </div>
+
+            <textarea id="campoRoteiro" class="campo-roteiro" spellcheck="true">Olá! Seja muito bem-vindo.
+
+Este é o teleprompter da UpTake MKT.
+
+Agora você pode salvar todos os seus roteiros em uma biblioteca, consultar quando quiser e acompanhar a data de criação e o último uso.
+
+Quando estiver pronto, clique em iniciar.
+
+Boa gravação!</textarea>
+
+            <div class="informacoes-roteiro">
+              <span id="contadorPalavras">0 palavras</span>
+              <span id="tempoLeitura">0 min de leitura</span>
+            </div>
+
+            <div class="acoes-roteiro">
+              <button class="botao botao-principal" id="botaoSalvarRoteiro">Salvar roteiro</button>
+              <button class="botao botao-secundario" id="botaoNovoRoteiro">Novo</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-cabecalho">
+            <div><span class="indicador"></span><h2>Leitura</h2></div>
+            <small>Somente o palco é personalizável</small>
+          </div>
+
+          <div class="card-conteudo grade-configuracoes">
+            <div class="campo campo-completo">
+              <label for="controleVelocidade">Velocidade</label>
+              <div class="controle-faixa">
+                <input type="range" id="controleVelocidade" min="10" max="250" value="72">
+                <span id="valorVelocidade">72</span>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="tempoContagem">Contagem</label>
+              <select id="tempoContagem">
+                <option value="0">Desativada</option>
+                <option value="3" selected>3 segundos</option>
+                <option value="5">5 segundos</option>
+                <option value="10">10 segundos</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="efeitoTexto">Efeito do texto</label>
+              <select id="efeitoTexto">
+                <option value="rolagem" selected>Rolagem contínua</option>
+                <option value="foco">Linha em foco</option>
+                <option value="suave">Entrada suave</option>
+                <option value="deslizante">Deslizamento</option>
+                <option value="cinematico">Cinematográfico</option>
+                <option value="pulso">Pulso leve</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="tamanhoFonte">Tamanho</label>
+              <div class="controle-faixa">
+                <input type="range" id="tamanhoFonte" min="28" max="110" value="62">
+                <span id="valorTamanhoFonte">62px</span>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="fonteTexto">Fonte</label>
+              <select id="fonteTexto">
+                <option value="Inter, Arial, sans-serif">Inter</option>
+                <option value="Arial, sans-serif">Arial</option>
+                <option value="Verdana, sans-serif">Verdana</option>
+                <option value="'Trebuchet MS', sans-serif">Trebuchet</option>
+                <option value="Georgia, serif">Georgia</option>
+                <option value="'Times New Roman', serif">Times New Roman</option>
+                <option value="'Courier New', monospace">Courier New</option>
+                <option value="'Arial Black', Arial, sans-serif">Arial Black</option>
+                <option value="Tahoma, sans-serif">Tahoma</option>
+                <option value="'Segoe UI', sans-serif">Segoe UI</option>
+                <option value="'Century Gothic', sans-serif">Century Gothic</option>
+                <option value="Impact, sans-serif">Impact</option>
+                <option value="'Lucida Sans', sans-serif">Lucida Sans</option>
+              </select>
+            </div>
+
+            <div class="campo campo-completo">
+              <label for="alturaLinha">Espaçamento entre linhas</label>
+              <div class="controle-faixa">
+                <input type="range" id="alturaLinha" min="1" max="2.2" step="0.05" value="1.45">
+                <span id="valorAlturaLinha">1.45</span>
+              </div>
+            </div>
+
+            <div class="campo campo-completo">
+              <label for="larguraTexto">Largura do texto</label>
+              <div class="controle-faixa">
+                <input type="range" id="larguraTexto" min="42" max="96" value="84">
+                <span id="valorLarguraTexto">84%</span>
+              </div>
+            </div>
+
+            <div class="campo">
+              <label for="corTexto">Cor do texto</label>
+              <input type="color" id="corTexto" value="#ffffff">
+            </div>
+
+            <div class="campo">
+              <label for="corFundo">Cor do palco</label>
+              <input type="color" id="corFundo" value="#000000">
+            </div>
+
+            <div class="campo">
+              <label for="alinhamentoTexto">Alinhamento</label>
+              <select id="alinhamentoTexto">
+                <option value="left">Esquerda</option>
+                <option value="center" selected>Centralizado</option>
+                <option value="right">Direita</option>
+                <option value="justify">Justificado</option>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="pesoTexto">Peso</label>
+              <select id="pesoTexto">
+                <option value="400">Regular</option>
+                <option value="500">Médio</option>
+                <option value="600" selected>Semibold</option>
+                <option value="700">Negrito</option>
+                <option value="800">Extra negrito</option>
+              </select>
+            </div>
+
+            <div class="campo campo-completo">
+              <div class="opcao-chave">
+                <span>Espelhar horizontalmente</span>
+                <button type="button" class="chave" id="espelharHorizontal"></button>
+              </div>
+            </div>
+
+            <div class="campo campo-completo">
+              <div class="opcao-chave">
+                <span>Espelhar verticalmente</span>
+                <button type="button" class="chave" id="espelharVertical"></button>
+              </div>
+            </div>
+
+            <div class="campo campo-completo">
+              <div class="opcao-chave">
+                <span>Exibir linha guia</span>
+                <button type="button" class="chave ativo" id="mostrarGuia"></button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </aside>
+
+      <section class="card palco-card" id="palcoCard">
+        <div class="barra-controle">
+          <div class="grupo-botoes">
+            <button class="botao botao-principal" id="botaoIniciar">Iniciar</button>
+            <button class="botao botao-secundario" id="botaoPausar">Pausar</button>
+            <button class="botao botao-perigo" id="botaoReiniciar">Reiniciar</button>
+          </div>
+
+          <div class="status" id="statusTeleprompter">
+            <span></span>
+            <strong id="textoStatus">Pronto para gravar</strong>
+          </div>
+        </div>
+
+        <div class="palco" id="palco">
+          <div class="linha-guia" id="linhaGuia"></div>
+          <div class="texto-teleprompter efeito-rolagem" id="textoTeleprompter"></div>
+          <div class="dica-palco">Toque em iniciar ou pressione espaço</div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- BIBLIOTECA VISÍVEL NO PRÓPRIO SITE -->
+  <section class="secao-biblioteca" id="secaoBiblioteca">
+    <div class="biblioteca-cabecalho-site">
+      <div>
+        <span class="modal-etiqueta">Banco de roteiros</span>
+        <h2>Meus roteiros salvos</h2>
+        <p>Consulte, carregue, edite ou exclua seus roteiros sem sair desta página.</p>
+      </div>
+
+      <div class="biblioteca-acoes-topo">
+        <button class="botao botao-secundario" id="botaoExportarPlanilha">Backup da planilha</button>
+        <label class="botao botao-secundario" for="inputImportarPlanilha">Restaurar planilha</label>
+        <input type="file" id="inputImportarPlanilha" accept=".csv,text/csv" hidden>
+      </div>
+    </div>
+
+    <div class="biblioteca-ferramentas biblioteca-ferramentas-site">
+      <input type="search" id="buscaRoteiros" placeholder="Pesquisar por título ou conteúdo">
+      <span id="totalRoteiros">0 roteiros salvos</span>
+    </div>
+
+    <div class="lista-roteiros lista-roteiros-site" id="listaRoteiros"></div>
+
+    <div class="biblioteca-vazia oculto" id="bibliotecaVazia">
+      <strong>Nenhum roteiro salvo</strong>
+      <p>Digite um título, escreva seu roteiro e clique em “Salvar roteiro”.</p>
+    </div>
+  </section>
+
+  <div class="aviso" id="aviso"></div>
+  <script src="script.js"></script>
+</body>
+</html>
